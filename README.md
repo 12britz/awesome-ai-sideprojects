@@ -51,6 +51,7 @@ You've seen the demos. You've bookmarked 47 tabs. Now it's time to ship somethin
 | [Knowledge Graph Builder](https://github.com/langchain-ai/langgraph) | Graph DB + LLM | Notes → connected graph |
 | [Task Organizer](https://github.com/langchain-ai/langgraph) | LangGraph + Tasks | Brain dump → organized todos |
 | [Travel Planner](https://github.com/langchain-ai/langgraph) | LangChain + Search | "Portugal but I don't plan" → full itinerary |
+| [ReMynd](https://remyndai.com) | - | - |
 
 ### 💰 Business & Marketing
 
